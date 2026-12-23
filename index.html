@@ -2,63 +2,146 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ROMVOX AFRICA</title>
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #071b3a;
-  color: white;
-}
-header {
-  background: #102b52;
-  text-align: center;
-  padding: 25px;
-}
-h1 { color: #ff941f; }
-main { padding: 20px; }
-.card {
-  background: white;
-  color: #102b52;
-  padding: 18px;
-  margin: 12px 0;
-  border-radius: 12px;
-}
-.card h2 { color: #e87916; }
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#071b3a;color:#fff}
+header{background:#102b52;padding:22px 15px;text-align:center}
+.logo{font-size:30px;font-weight:bold;color:#ff941f}
+header p{margin:8px 0 0}
+nav{display:flex;justify-content:space-around;flex-wrap:wrap;background:#163b69;padding:12px 4px;gap:10px}
+nav a{color:white;text-decoration:none;font-size:14px}
+main{padding:16px;max-width:850px;margin:auto}
+h2{color:#ff941f}
+.welcome{background:#173e70;padding:20px;border-radius:14px;text-align:center}
+.card{background:white;color:#102b52;padding:17px;margin:13px 0;border-radius:12px}
+.card h3{color:#e87916;margin-top:0}
+button{background:#f28a18;color:white;border:0;padding:11px 16px;border-radius:8px;font-weight:bold}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+footer{text-align:center;padding:25px;background:#102b52;margin-top:25px}
+.small{font-size:13px;color:#d6e4f5}
 </style>
 </head>
 <body>
+
 <header>
-<h1>ROMVOX AFRICA</h1>
+<div class="logo">ROMVOX AFRICA</div>
 <p>Le monde connecté à toi.</p>
+<p class="small">L'Afrique réunie sur une seule plateforme</p>
 </header>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#actualites">Actualités</a>
+<a href="#commerce">Commerce</a>
+<a href="#emploi">Emploi</a>
+<a href="#formation">Formation</a>
+<a href="#sport">Sport</a>
+<a href="#culture">Culture</a>
+</nav>
+
 <main>
+<section id="accueil" class="welcome">
 <h2>Bienvenue sur ROMVOX AFRICA</h2>
+<p>Découvre l'actualité, les opportunités et les talents de toute l'Afrique.</p>
+<select id="pays">
+<option value="">Choisir ton pays</option>
+<option>Côte d'Ivoire</option>
+<option>Sénégal</option>
+<option>Burkina Faso</option>
+<option>Mali</option>
+<option>Ghana</option>
+<option>Nigeria</option>
+<option>Gabon</option>
+<option>Cameroun</option>
+<option>Guinée</option>
+<option>Togo</option>
+<option>Bénin</option>
+<option>Autre pays africain</option>
+</select>
+<input id="recherche" placeholder="Rechercher sur ROMVOX AFRICA">
+<button onclick="chercher()">Rechercher</button>
+</section>
+
+<section id="actualites">
+<h2>📰 Actualités</h2>
 <div class="card">
-<h2>Actualités</h2>
-<p>Les nouvelles de toute l'Afrique.</p>
+<h3>Les nouvelles de l'Afrique</h3>
+<p>Retrouve ici les informations importantes des pays africains.</p>
 </div>
+</section>
+
+<section id="commerce">
+<h2>🛍️ Commerce</h2>
 <div class="card">
-<h2>Commerce</h2>
-<p>Découvrez les produits africains.</p>
+<h3>Marché africain</h3>
+<p>Un espace pour découvrir les produits et les entreprises africaines.</p>
+<button onclick="alerte('Le commerce sera bientôt disponible.')">Découvrir</button>
 </div>
+</section>
+
+<section id="emploi">
+<h2>💼 Emploi</h2>
 <div class="card">
-<h2>Emploi</h2>
-<p>Découvrez les opportunités professionnelles.</p>
+<h3>Offres d'emploi</h3>
+<p>Découvre les opportunités professionnelles en Afrique.</p>
+<button onclick="alerte('Les offres d’emploi seront bientôt disponibles.')">Voir les offres</button>
 </div>
+</section>
+
+<section id="formation">
+<h2>🎓 Formation</h2>
 <div class="card">
-<h2>Formation</h2>
-<p>Apprenez et développez vos compétences.</p>
+<h3>Apprendre et progresser</h3>
+<p>Découvre des formations et développe tes compétences.</p>
+<button onclick="alerte('Les formations seront bientôt disponibles.')">Découvrir</button>
 </div>
+</section>
+
+<section id="sport">
+<h2>⚽ Sport</h2>
 <div class="card">
-<h2>Sport</h2>
-<p>Suivez le sport africain.</p>
+<h3>Le sport africain</h3>
+<p>Football, basketball et actualités sportives.</p>
 </div>
+</section>
+
+<section id="culture">
+<h2>🎭 Culture</h2>
 <div class="card">
-<h2>Culture</h2>
-<p>Découvrez les cultures africaines.</p>
+<h3>La richesse de l'Afrique</h3>
+<p>Musique, traditions, arts et découvertes culturelles.</p>
 </div>
+</section>
+
+<section>
+<h2>🌍 Notre ambition</h2>
+<div class="card">
+<p>ROMVOX AFRICA veut connecter les 54 pays africains grâce à une plateforme moderne et accessible.</p>
+</div>
+</section>
 </main>
+
+<footer>
+<strong>ROMVOX AFRICA</strong>
+<p>Le monde connecté à toi.</p>
+<p class="small">Version de démonstration</p>
+</footer>
+
+<script>
+function alerte(message){
+  alert(message);
+}
+function chercher(){
+  const valeur=document.getElementById("recherche").value.trim();
+  if(valeur){
+    alert("Recherche : "+valeur+". Le moteur de recherche sera connecté prochainement.");
+  }else{
+    alert("Écris un mot à rechercher.");
+  }
+}
+</script>
+
 </body>
 </html>
