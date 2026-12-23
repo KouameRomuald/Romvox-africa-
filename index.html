@@ -1,22 +1,172 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b3a"><title>ROMVOX AFRICA</title>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b3a">
+<title>ROMVOX AFRICA</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#071b3a;color:white;font:16px Arial,sans-serif;line-height:1.5}header,footer{background:#102b52;text-align:center;padding:22px 12px}.logo{font-size:clamp(28px,6vw,40px);font-weight:bold;color:#ff941f}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;background:#163b69;padding:13px}nav a{color:white;text-decoration:none}main{max-width:950px;margin:auto;padding:16px}.welcome,.panel{background:#173e70;padding:22px;border-radius:16px;margin:16px 0}.welcome{text-align:center}h1,h2{color:#ff941f}.controls{display:grid;gap:10px;margin-top:18px}input,select,button{font:inherit;padding:13px;border:0;border-radius:9px}button{background:#f28a18;color:white;font-weight:bold}.title{color:#ff941f;margin-top:28px}.news{background:white;color:#173e70;padding:16px;border-radius:12px;margin:12px 0}.news h3{color:#b96a08;margin:4px 0}.meta,.small{font-size:13px;color:#d6e4f5}.news .meta{color:#52657d}.news a{color:#0759a5;font-weight:bold}@media(min-width:650px){.controls{grid-template-columns:1fr 1fr}.controls button{grid-column:1/-1}}
-</style></head><body>
-<header><div class="logo">ROMVOX AFRICA</div><p>Le monde connecté à toi.</p><p class="small">L'Afrique réunie sur une seule plateforme</p></header>
-<nav><a href="#accueil">Accueil</a><a href="#actualites">Actualités</a><a href="#commerce">Commerce</a><a href="#emploi">Emploi</a><a href="#formation">Formation</a><a href="#sport">Sport</a><a href="#culture">Culture</a></nav>
+:root{--navy:#071b3a;--blue:#173e70;--orange:#f28a18;--white:#fff;--muted:#d6e4f5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.55}
+header{text-align:center;padding:28px 16px;background:#102b52}
+.logo{font-size:clamp(28px,7vw,44px);font-weight:800;color:#ff941f;letter-spacing:1px}
+header p{margin:8px 0;color:#fff;font-size:18px}
+header .small{color:var(--muted);font-size:14px}
+nav{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;background:#163b69;padding:14px 10px}
+nav a{color:white;text-decoration:none;font-size:16px}
+nav a:hover{color:#ffb35c}
+main{max-width:900px;margin:auto;padding:18px}
+.welcome{background:#173e70;padding:26px 20px;border-radius:18px;text-align:center;margin:12px 0 28px}
+h1,h2{color:#ff941f}
+.welcome h1{font-size:clamp(26px,6vw,38px);margin:8px 0 14px}
+.welcome p{font-size:18px}
+.controls{display:grid;gap:12px;margin:22px auto;max-width:650px}
+input,select,button{font:inherit;border-radius:10px;padding:14px;border:0}
+input,select{width:100%;background:white;color:#172b45}
+button{background:var(--orange);color:white;font-weight:bold;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.hint{font-size:14px;color:var(--muted)}
+.section-title{margin-top:30px}
+.card{background:white;color:#102b52;padding:18px;border-radius:14px;margin:14px 0}
+.card h3{color:#b86b12;margin:0 0 8px}
+.news-card a{color:#9a570b;font-weight:bold;text-decoration:none}
+.news-card a:hover{text-decoration:underline}
+.meta{font-size:13px;color:#66758a;margin-bottom:8px}
+.status{padding:12px;background:#102b52;border-radius:10px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+footer{text-align:center;padding:28px 16px;background:#102b52;margin-top:30px}
+footer p{margin:6px}
+@media(min-width:650px){.controls{grid-template-columns:1fr 1fr}.controls button{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">ROMVOX AFRICA</div>
+  <p>Le monde connecté à toi.</p>
+  <p class="small">L'Afrique réunie sur une seule plateforme</p>
+</header>
+<nav>
+  <a href="#accueil">Accueil</a><a href="#actualites">Actualités</a><a href="#commerce">Commerce</a>
+  <a href="#emploi">Emploi</a><a href="#formation">Formation</a><a href="#sport">Sport</a><a href="#culture">Culture</a>
+</nav>
 <main>
-<section id="accueil" class="welcome"><h1>Bienvenue sur ROMVOX AFRICA</h1><p>Découvre l'actualité, les opportunités et les talents de toute l'Afrique.</p>
-<div class="controls"><select id="country"><option value="">Tous les pays africains</option><option>Afrique du Sud</option><option>Algérie</option><option>Angola</option><option>Bénin</option><option>Botswana</option><option>Burkina Faso</option><option>Burundi</option><option>Cabo Verde</option><option>Cameroun</option><option>Comores</option><option>Congo</option><option>Côte d'Ivoire</option><option>Djibouti</option><option>Égypte</option><option>Érythrée</option><option>Eswatini</option><option>Éthiopie</option><option>Gabon</option><option>Gambie</option><option>Ghana</option><option>Guinée</option><option>Guinée-Bissau</option><option>Guinée équatoriale</option><option>Kenya</option><option>Lesotho</option><option>Libéria</option><option>Libye</option><option>Madagascar</option><option>Malawi</option><option>Mali</option><option>Maroc</option><option>Maurice</option><option>Mauritanie</option><option>Mozambique</option><option>Namibie</option><option>Niger</option><option>Nigeria</option><option>Ouganda</option><option>République centrafricaine</option><option>République démocratique du Congo</option><option>Rwanda</option><option>Sao Tomé-et-Principe</option><option>Sénégal</option><option>Seychelles</option><option>Sierra Leone</option><option>Somalie</option><option>Soudan</option><option>Soudan du Sud</option><option>Tanzanie</option><option>Tchad</option><option>Togo</option><option>Tunisie</option><option>Zambie</option><option>Zimbabwe</option></select>
-<input id="search" type="search" placeholder="Rechercher une actualité…"><button id="refresh">Actualiser les actualités</button></div><p class="small">Choisis un pays ou recherche un sujet dans les articles reçus.</p></section>
-<section id="actualites"><h2 class="title">📰 Actualités africaines</h2><p id="status" class="small">Chargement des actualités…</p><div id="news"></div><p class="small">Les articles appartiennent à leurs médias. ROMVOX AFRICA affiche des extraits et renvoie vers les publications originales.</p></section>
-<section id="commerce" class="panel"><h2>🛍️ Commerce</h2><p>Découvre les produits et les entreprises africaines.</p></section><section id="emploi" class="panel"><h2>💼 Emploi</h2><p>Découvre les opportunités professionnelles en Afrique.</p></section><section id="formation" class="panel"><h2>🎓 Formation</h2><p>Apprends et développe tes compétences.</p></section><section id="sport" class="panel"><h2>⚽ Sport</h2><p>Football, basketball et actualités sportives.</p></section><section id="culture" class="panel"><h2>🎭 Culture</h2><p>Musique, traditions, arts et découvertes culturelles.</p></section>
-</main><footer><strong>ROMVOX AFRICA</strong><p>Le monde connecté à toi.</p><p class="small">Version de démonstration — actualités issues de médias externes.</p></footer>
+<section id="accueil" class="welcome">
+  <h1>Bienvenue sur ROMVOX AFRICA</h1>
+  <p>Découvre l'actualité, les opportunités et les talents de toute l'Afrique.</p>
+  <div class="controls">
+    <select id="country" aria-label="Choisir un pays">
+      <option value="">Tous les pays africains</option>
+      <option>Côte d'Ivoire</option><option>Sénégal</option><option>Burkina Faso</option>
+      <option>Mali</option><option>Ghana</option><option>Nigeria</option><option>Gabon</option>
+      <option>Cameroun</option><option>Guinée</option><option>Togo</option><option>Bénin</option>
+      <option>Afrique du Sud</option><option>Kenya</option><option>Maroc</option><option>RDC</option>
+    </select>
+    <input id="search" type="search" placeholder="Rechercher une actualité..." aria-label="Rechercher une actualité">
+    <button id="refresh" type="button">Actualiser les actualités</button>
+  </div>
+  <p class="hint">Choisis un pays ou recherche un sujet dans les articles reçus.</p>
+</section>
+
+<section id="actualites">
+  <h2 class="section-title">📰 Actualités africaines</h2>
+  <div id="status" class="status" aria-live="polite">Chargement des actualités…</div>
+  <div id="news"></div>
+  <p class="hint">Les articles restent la propriété de leurs médias. ROMVOX AFRICA affiche des extraits et renvoie vers les publications originales.</p>
+</section>
+
+<section id="commerce"><h2 class="section-title">🛍️ Commerce</h2><div class="card"><h3>Marché africain</h3><p>Découvre les produits et les entreprises africaines.</p><p class="hint">Cette rubrique sera enrichie progressivement.</p></div></section>
+<section id="emploi"><h2 class="section-title">💼 Emploi</h2><div class="card"><h3>Offres d'emploi</h3><p>Découvre les opportunités professionnelles en Afrique.</p></div></section>
+<section id="formation"><h2 class="section-title">🎓 Formation</h2><div class="card"><h3>Apprendre et progresser</h3><p>Découvre des formations et développe tes compétences.</p></div></section>
+<section id="sport"><h2 class="section-title">⚽ Sport</h2><div class="card"><h3>Le sport africain</h3><p>Football, basketball et actualités sportives.</p></div></section>
+<section id="culture"><h2 class="section-title">🎭 Culture</h2><div class="card"><h3>La richesse de l'Afrique</h3><p>Musique, traditions, arts et découvertes culturelles.</p></div></section>
+<section><h2 class="section-title">🌍 Notre ambition</h2><div class="card"><p>ROMVOX AFRICA veut connecter les 54 pays africains grâce à une plateforme moderne et accessible.</p></div></section>
+</main>
+<footer><strong>ROMVOX AFRICA</strong><p>Le monde connecté à toi.</p><p class="hint">Version de démonstration — actualités fournies par des médias externes.</p></footer>
+
 <script>
-const feeds=[{name:"RFI Afrique",url:"https://www.rfi.fr/fr/afrique/rss"},{name:"BBC Afrique",url:"https://feeds.bbci.co.uk/afrique/rss.xml"},{name:"Africanews",url:"https://fr.africanews.com/feed/rss"}];let articles=[];
-const clean=s=>String(s||"").replace(/<[^>]*>/g," ").replace(/\\s+/g," ").trim();
-function render(){let q=document.getElementById("search").value.toLocaleLowerCase("fr"),c=document.getElementById("country").value.toLocaleLowerCase("fr");let list=articles.filter(a=>(!q||(a.title+" "+a.description).toLocaleLowerCase("fr").includes(q))&&(!c||(a.title+" "+a.description).toLocaleLowerCase("fr").includes(c)));let box=document.getElementById("news");box.innerHTML="";if(!list.length){box.innerHTML='<div class="news">Aucun article ne correspond. Essaie une autre recherche.</div>';return}list.slice(0,35).forEach(a=>{let d=document.createElement("article");d.className="news";d.innerHTML='<div class="meta">'+a.source+' · '+a.date+'</div><h3>'+a.title+'</h3><p>'+a.description+'</p><a target="_blank" rel="noopener" href="'+a.link+'">Lire l’article original ↗</a>';box.appendChild(d)})}
-async function getFeed(f){let u="https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(f.url),r=await fetch(u);if(!r.ok)throw Error("Flux indisponible");let j=await r.json();if(j.status!=="ok")throw Error("Flux indisponible");return(j.items||[]).map(x=>({title:clean(x.title),description:clean(x.description||x.content).slice(0,240),link:x.link||"#",date:x.pubDate?new Date(x.pubDate).toLocaleDateString("fr-FR"):"Date non précisée",source:f.name}))}
-async function refresh(){let s=document.getElementById("status");s.textContent="Chargement des flux d’actualité…";document.getElementById("news").innerHTML="";let rs=await Promise.allSettled(feeds.map(getFeed));articles=rs.filter(x=>x.status==="fulfilled").flatMap(x=>x.value);if(!articles.length){s.textContent="Les flux sont temporairement inaccessibles. Vérifie ta connexion ou réessaie plus tard.";return}s.textContent=articles.length+" articles reçus. Certaines sources peuvent être temporairement indisponibles.";render()}
-document.getElementById("refresh").addEventListener("click",refresh);document.getElementById("search").addEventListener("input",render);document.getElementById("country").addEventListener("change",render);refresh();
-</script></body></html
+const feeds = [
+  {name:"RFI Afrique", url:"https://www.rfi.fr/fr/afrique/rss"},
+  {name:"Africanews", url:"https://fr.africanews.com/feed/rss"},
+  {name:"BBC Afrique", url:"https://feeds.bbci.co.uk/afrique/monde/rss.xml"}
+];
+const newsBox = document.getElementById("news");
+const statusBox = document.getElementById("status");
+const searchBox = document.getElementById("search");
+let articles = [];
+
+function cleanText(value) {
+  const node = document.createElement("div");
+  node.innerHTML = value || "";
+  return (node.textContent || "").trim();
+}
+function showArticles() {
+  const term = searchBox.value.trim().toLocaleLowerCase("fr");
+  const country = document.getElementById("country").value;
+  const filtered = articles.filter(item => {
+    const text = (item.title + " " + item.description + " " + item.source).toLocaleLowerCase("fr");
+    return (!term || text.includes(term)) && (!country || text.includes(country.toLocaleLowerCase("fr")));
+  });
+  newsBox.innerHTML = "";
+  if (!filtered.length) {
+    newsBox.innerHTML = '<div class="card"><p>Aucun article ne correspond à cette recherche. Essaie un autre mot ou choisis « Tous les pays africains ».</p></div>';
+    return;
+  }
+  filtered.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "card news-card";
+    const title = document.createElement("h3");
+    const link = document.createElement("a");
+    link.href = item.link;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = item.title || "Lire l'article";
+    title.appendChild(link);
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent = item.source + (item.date ? " · " + item.date : "");
+    const desc = document.createElement("p");
+    desc.textContent = item.description.slice(0, 260) + (item.description.length > 260 ? "…" : "");
+    card.append(title, meta, desc);
+    newsBox.appendChild(card);
+  });
+}
+async function getFeed(feed) {
+  const endpoint = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(feed.url);
+  const response = await fetch(endpoint);
+  if (!response.ok) throw new Error("Réponse réseau indisponible");
+  const data = await response.json();
+  if (data.status !== "ok" || !Array.isArray(data.items)) throw new Error("Flux indisponible");
+  return data.items.map(item => ({
+    title: cleanText(item.title),
+    description: cleanText(item.description || item.content),
+    link: item.link,
+    date: item.pubDate ? new Date(item.pubDate).toLocaleDateString("fr-FR") : "",
+    source: feed.name
+  })).filter(item => item.title && item.link);
+}
+async function refreshNews() {
+  const button = document.getElementById("refresh");
+  button.disabled = true;
+  button.textContent = "Chargement…";
+  statusBox.textContent = "Connexion aux médias…";
+  newsBox.innerHTML = "";
+  const results = await Promise.allSettled(feeds.map(getFeed));
+  articles = results.filter(result => result.status === "fulfilled").flatMap(result => result.value);
+  articles.sort((a,b) => new Date(b.date) - new Date(a.date));
+  const failed = results.filter(result => result.status === "rejected").length;
+  statusBox.textContent = articles.length
+    ? articles.length + " articles reçus." + (failed ? " Certaines sources sont temporairement indisponibles." : "")
+    : "Impossible de récupérer les articles pour le moment. Vérifie ta connexion et réessaie plus tard.";
+  showArticles();
+  button.disabled = false;
+  button.textContent = "Actualiser les actualités";
+}
+document.getElementById("refresh").addEventListener("click", refreshNews);
+searchBox.addEventListener("input", showArticles);
+document.getElementById("country").addEventListener("change", showArticles);
+refreshNews();
+</script>
+</body>
+</html>
